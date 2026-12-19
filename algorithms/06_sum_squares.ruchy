@@ -1,0 +1,9 @@
+def sum_squares (n : Int) : Int :=
+  let mut acc := 0
+  for i in 1..n do
+    acc := acc + i * i
+  acc
+
+def test_sum_squares : Bool := sum_squares 11 == 385
+
+def main : Int := sum_squares 11
