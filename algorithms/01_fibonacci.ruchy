@@ -1,0 +1,9 @@
+total def fib (n : Nat) : Nat :=
+  match n
+  | 0 => 0
+  | 1 => 1
+  | k + 1 => fib k + (match k | 0 => 0 | j + 1 => fib j)
+
+def test_fib : Bool := fib 12 == 144
+
+def main : Nat := fib 12

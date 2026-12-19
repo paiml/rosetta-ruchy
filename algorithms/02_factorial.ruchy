@@ -1,0 +1,8 @@
+total def fact (n : Nat) : Nat :=
+  match n
+  | 0 => 1
+  | k + 1 => (k + 1) * fact k
+
+def test_fact : Bool := fact 7 == 5040
+
+def main : Nat := fact 7
