@@ -31,9 +31,6 @@ thiserror.workspace = true
 walkdir.workspace = true
 regex.workspace = true
 
-# Quality analysis integration (optional)
-pmat = { git = "https://github.com/paiml/paiml-mcp-agent-toolkit.git", optional = true }
-
 # Logging
 tracing.workspace = true
 tracing-subscriber.workspace = true
@@ -44,4 +41,4 @@ assert_cmd.workspace = true
 
 [features]
 default = ["pmat-integration"]
-pmat-integration = ["pmat"]
+pmat-integration = []
